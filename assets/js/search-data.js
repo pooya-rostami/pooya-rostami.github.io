@@ -37,18 +37,7 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/repositories/";
           },
-        },{id: "post-a-post-with-formatting-and-links",
-        
-          title: "a post with formatting and links",
-        
-        description: "march &amp; april, looking forward to summer",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/blog/2015/formatting-and-links/";
-          
-        },
-      },{id: "news-new-paper-an-empirical-study-of-the-evolution-of-github-actions-workflows-accepted-journal-of-systems-amp-amp-software-jss",
+        },{id: "news-new-paper-an-empirical-study-of-the-evolution-of-github-actions-workflows-accepted-journal-of-systems-amp-amp-software-jss",
           title: 'New paper An Empirical Study of the Evolution of GitHub Actions Workflows accepted...',
           description: "",
           section: "News",},{id: "news-invited-as-a-pc-member-belgium-netherlands-software-evolution-workshop-benevol-2026",
@@ -84,12 +73,7 @@ ninja.data = [{
           section: "News",},{id: "news-invited-as-a-local-chair-26th-belgium-netherlands-software-evolution-workshop-to-host-at-ku-leuven-group-t-bnevol-2027",
           title: 'Invited as a Local chair @ 26th Belgium-Netherlands Software Evolution Workshop to host...',
           description: "",
-          section: "News",},{id: "projects-project-1",
-          title: 'project 1',
-          description: "with background image",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/1_project/";
-            },},{
+          section: "News",},{
         id: 'social-cv',
         title: 'CV',
         section: 'Socials',
